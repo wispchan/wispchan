@@ -1,7 +1,7 @@
 ### Hi there 👋, I am a college student in Shanghai.
 
    
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=wispchan&show_icons=true&include_all_commits=true&hide_border=true" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wispchan&hide_border=true&layout=compact" /> |
+| <img align="center" src="https://github-readme-stats.vercel.app/api?username=wispchan&show_icons=true&hide_border=true" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wispchan&hide_border=true&layout=compact" /> |
 | ------------- | ------------- |
 
 <!--
