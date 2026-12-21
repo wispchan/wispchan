@@ -1,11 +1,11 @@
 ### Hi there 👋, I am a college student in Shanghai.
 
    
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=lyb926&show_icons=true&include_all_commits=true&hide_border=true" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyb926&hide_border=true&layout=compact" /> |
+| <img align="center" src="https://github-readme-stats.vercel.app/api?username=wispchan&show_icons=true&include_all_commits=true&hide_border=true" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wispchan&hide_border=true&layout=compact" /> |
 | ------------- | ------------- |
 
 <!--
-**LYB926/LYB926** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**wispchan/wispchan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
